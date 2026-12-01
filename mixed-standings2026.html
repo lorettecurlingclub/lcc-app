@@ -12,7 +12,7 @@
 
   <link
     rel="stylesheet"
-    href="styles.css?v=20"
+    href="styles.css?v=21"
   >
 
   <script
@@ -44,12 +44,40 @@
         alt="Mixed League"
         class="league-logo"
       >
+    
     </header>
 
-<div
-  id="standings-container"
-  aria-live="polite"
->
+    <!-- Team Statistics Promotion -->
+    <section
+      class="standings-team-stats-promo"
+      aria-labelledby="team-stats-promo-heading"
+    >
+      <div
+        class="standings-team-stats-promo-icon"
+        aria-hidden="true"
+      >
+        📊
+      </div>
+
+      <div class="standings-team-stats-promo-content">
+        <h2 id="team-stats-promo-heading">
+          Explore Your Team Statistics
+        </h2>
+
+        <p>
+          Want to see how your team is performing?
+          Tap or click your team name in the standings
+          to view your record, game results, and team
+          statistics throughout the season!
+        </p>
+      </div>
+    </section>
+
+    <div
+      id="standings-container"
+      aria-live="polite"
+    >
+
   <section class="standings-card">
     <header class="standings-card-heading">
       <h1>
