@@ -256,38 +256,40 @@ const doublesLeagueData = {
   ]
 },
 
-    {
-      week: 8,
-      date: "2026-11-29",
-      displayDate: "November 29, 2026",
-      phase: "playoffs",
-      drawTime: "6:30 PM",
-      byeLabel: "B3",
+    
+{
+  week: 8,
+  date: "2026-11-29",
+  displayDate: "November 29, 2026",
+  phase: "playoffs",
+  drawTime: "6:30 PM",
+  byeLabel: "B3",
 
-      games: [
-        {
-          sheet: 1,
-          teamALabel: "A1",
-          teamBLabel: "A2",
-          resultType: "win",
-    winner: A1
-        },
-        {
-          sheet: 2,
-          teamALabel: "A3",
-          teamBLabel: "A4",
-          resultType: "tie",
-          winnerLabel: null
-        },
-        {
-          sheet: 3,
-          teamALabel: "B1",
-          teamBLabel: "B2",
-          resultType: "win",
-    winner: B2
-        }
-      ]
+  games: [
+    {
+      sheet: 1,
+      teamALabel: "A1",
+      teamBLabel: "A2",
+      resultType: "win",
+      winnerLabel: "A1"
     },
+    {
+      sheet: 2,
+      teamALabel: "A3",
+      teamBLabel: "A4",
+      resultType: "tie",
+      winnerLabel: null
+    },
+    {
+      sheet: 3,
+      teamALabel: "B1",
+      teamBLabel: "B2",
+      resultType: "win",
+      winnerLabel: "B2"
+    }
+  ]
+},
+
 
     {
       week: 9,
