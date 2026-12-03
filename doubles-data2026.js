@@ -269,22 +269,22 @@ const doublesLeagueData = {
           sheet: 1,
           teamALabel: "A1",
           teamBLabel: "A2",
-          resultType: null,
-          winnerLabel: null
+          resultType: "win",
+    winner: A1
         },
         {
           sheet: 2,
           teamALabel: "A3",
           teamBLabel: "A4",
-          resultType: null,
+          resultType: "tie",
           winnerLabel: null
         },
         {
           sheet: 3,
           teamALabel: "B1",
           teamBLabel: "B2",
-          resultType: null,
-          winnerLabel: null
+          resultType: "win",
+    winner: B2
         }
       ]
     },
