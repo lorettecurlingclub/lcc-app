@@ -445,22 +445,22 @@ const ladiesLeagueData = {
           sheet: 1,
           teamA: 3,
           teamB: 8,
-          resultType: null,
-          winner: null
+          resultType: "win",
+  winner: 3
         },
         {
           sheet: 2,
           teamA: 1,
           teamB: 5,
-          resultType: null,
-          winner: null
+          resultType: "tie",
+      winner: null
         },
         {
           sheet: 3,
           teamA: 2,
           teamB: 6,
-          resultType: null,
-          winner: null
+          resultType: "win",
+  winner: 6
         }
       ],
 
