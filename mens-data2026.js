@@ -548,58 +548,58 @@ lateGames: [
     }
   ]
 },
+    
+{
+  week: 11,
+  date: "2026-12-10",
+  displayDate: "December 10, 2026",
+  phase: "regular",
+  fiftyFiftyTeam: 10,
+  byeTeam: 7,
+  earlyTime: "7:00 PM",
+  lateTime: "9:15 PM",
 
+  earlyGames: [
     {
-      week: 11,
-      date: "2026-12-10",
-      displayDate: "December 10, 2026",
-      phase: "regular",
-      fiftyFiftyTeam: 10,
-      byeTeam: 7,
-      earlyTime: "7:00 PM",
-      lateTime: "9:15 PM",
-
-      earlyGames: [
-        {
-          sheet: 1,
-          teamA: 9,
-          teamB: 8,
-          resultType: null,
-          winner: null
-        },
-        {
-          sheet: 2,
-          teamA: 5,
-          teamB: 6,
-          resultType: null,
-          winner: null
-        },
-        {
-          sheet: 3,
-          teamA: 1,
-          teamB: 2,
-          resultType: null,
-          winner: null
-        }
-      ],
-
-      lateGames: [
-        {
-          sheet: 1,
-          teamA: 11,
-          teamB: 10,
-          resultType: null,
-          winner: null
-        },
-        {
-          sheet: 2,
-          teamA: 3,
-          teamB: 4,
-          resultType: null,
-          winner: null
-        }
-      ]
+      sheet: 1,
+      teamA: 9,
+      teamB: 8,
+      resultType: "win",
+      winner: 9
     },
+    {
+      sheet: 2,
+      teamA: 5,
+      teamB: 6,
+      resultType: "win",
+      winner: 6
+    },
+    {
+      sheet: 3,
+      teamA: 1,
+      teamB: 2,
+      resultType: "win",
+      winner: 1
+    }
+  ],
+
+  lateGames: [
+    {
+      sheet: 1,
+      teamA: 11,
+      teamB: 10,
+      resultType: "win",
+      winner: 10
+    },
+    {
+      sheet: 2,
+      teamA: 3,
+      teamB: 4,
+      resultType: "win",
+      winner: 3
+    }
+  ]
+},
 
     {
       week: 12,
