@@ -553,22 +553,22 @@ lateGames: [
           sheet: 1,
           teamA: 1,
           teamB: 7,
-          resultType: null,
-          winner: null
+          resultType: "win",
+          winner: 1
         },
         {
           sheet: 2,
           teamA: 9,
           teamB: 5,
-          resultType: null,
-          winner: null
+          resultType: "win",
+          winner: 5
         },
         {
           sheet: 3,
           teamA: 8,
           teamB: 6,
-          resultType: null,
-          winner: null
+          resultType: "win",
+          winner: 6
         }
       ],
 
@@ -577,15 +577,15 @@ lateGames: [
           sheet: 1,
           teamA: 10,
           teamB: 4,
-          resultType: null,
-          winner: null
+          resultType: "win",
+          winner: 4
         },
         {
           sheet: 2,
           teamA: 2,
           teamB: 3,
-          resultType: null,
-          winner: null
+          resultType: "win",
+          winner: 2
         }
       ]
     },
