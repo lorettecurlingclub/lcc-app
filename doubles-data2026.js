@@ -311,15 +311,15 @@ const doublesLeagueData = {
           sheet: 2,
           teamALabel: "A2",
           teamBLabel: "A3",
-          resultType: null,
-          winnerLabel: null
+          resultType: "win",
+          winnerLabel: "A2"
         },
         {
           sheet: 3,
           teamALabel: "A1",
           teamBLabel: "A4",
-          resultType: null,
-          winnerLabel: null
+          resultType: "win",
+          winnerLabel: "A1"
         }
       ]
     },
@@ -344,8 +344,8 @@ const doublesLeagueData = {
           sheet: 2,
           teamALabel: "B2",
           teamBLabel: "B3",
-          resultType: null,
-          winnerLabel: null
+          resultType: "win",
+          winnerLabel: "B2"
         },
         {
           sheet: 3,
