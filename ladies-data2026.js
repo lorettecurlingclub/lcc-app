@@ -469,8 +469,8 @@ const ladiesLeagueData = {
           sheet: 2,
           teamA: 7,
           teamB: 9,
-          resultType: null,
-          winner: null
+          resultType: "win",
+          winner: 7
         }
       ]
     },
@@ -490,22 +490,22 @@ const ladiesLeagueData = {
           sheet: 1,
           teamA: 1,
           teamB: 2,
-          resultType: null,
-          winner: null
+          resultType: "win",
+          winner: 1
         },
         {
           sheet: 2,
           teamA: 3,
           teamB: 7,
-          resultType: null,
-          winner: null
+          resultType: "win",
+          winner: 7
         },
         {
           sheet: 3,
           teamA: 8,
           teamB: 9,
-          resultType: null,
-          winner: null
+          resultType: "win",
+          winner: 8
         }
       ],
 
@@ -514,8 +514,8 @@ const ladiesLeagueData = {
           sheet: 2,
           teamA: 4,
           teamB: 5,
-          resultType: null,
-          winner: null
+          resultType: "win",
+          winner: 4
         }
       ]
     },
