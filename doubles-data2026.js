@@ -351,8 +351,8 @@ const doublesLeagueData = {
           sheet: 3,
           teamALabel: "A4",
           teamBLabel: "A2",
-          resultType: null,
-          winnerLabel: null
+          resultType: "win",
+          winnerLabel: "A2"
         }
       ]
     },
